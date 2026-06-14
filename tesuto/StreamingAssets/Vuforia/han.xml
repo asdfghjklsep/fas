@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="han" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="hans_assembly" assemblyId="e0f070ce87ae458a94817b932e056e49">
+<Part name="han" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0344673 0.0992533 0.202388" rotation="AD: 1 0 0 180" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="-0.0227429 0.0992533 0.185596" rotation="AD: -1 0 1 180" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="-0.00246232 0.0653454 0.236454" rotation="AD: -0.932212 -0.432641 1.61464 165.129" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0004" translation="0.041221 0.0847247 0.202888" rotation="AD: 0.731172 -0.731172 2.72877 187.682" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.0227429 0.0992533 0.116662" rotation="AD: 1 0 1 180" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>
